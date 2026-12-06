@@ -317,27 +317,6 @@ const CATALOG_DATA = [
     ],
     "image": "assets/catalog/acc-velvet-mojaris.jpg",
     "badge": "Handmade Royal"
-  },
-  {
-    "id": "heritage-01",
-    "title": "Master Karigar Atelier – Bespoke Zardozi Craftsmanship",
-    "category": "accessories",
-    "categoryLabel": "Royal Accessories",
-    "priceRange": "Bespoke Royal Atelier",
-    "fabric": "Asaf Jahi Wooden Karchob Loom, Pure Silk Threads & Metallic Wires",
-    "work": "Authentic Hand Zardozi, Bullion Dabka, Nakshi & Basra Pearls",
-    "color": "Royal Sapphire, Crimson & Antique Gold Zari",
-    "occasion": "Heritage Master Tailoring & Royal Karigari",
-    "description": "Senior master craftsman at work in the historic Pathergatti atelier, executing intricate centuries-old Asaf Jahi court zardozi and bullion wire embroidery on pure silk textiles. Every bespoke groom garment passes through our master artisans for personalized fitting and hand-embroidery.",
-    "features": [
-      "130-year authentic Hyderabadi court embroidery lineage",
-      "Traditional wooden karchob frame hand craftsmanship",
-      "Custom monogramming and family crest embroidery available",
-      "Private bespoke consultation with senior master artisans"
-    ],
-    "image": "assets/heritage/heritage-craftsman-atelier.jpg",
-    "fullImage": "assets/heritage/heritage-craftsman-atelier.jpg",
-    "badge": "130-Year Atelier"
   }
 ];
 
